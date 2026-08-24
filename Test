@@ -1,0 +1,39 @@
+<yml_catalog date="2026-08-24 12:00">
+<shop>
+<name>Мій тестовий магазин</name>
+<company>asteril.com</company>
+<url>https://asteril.com</url>
+<categories xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<category id="2001">Електроніка</category>
+<category id="2002" parentId="2001">Комп'ютери та аксесуари</category>
+</categories>
+<offers xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<offer id="10" available="true">
+<url>https://asteril.com</url>
+<price>25000</price>
+<categoryId>2002</categoryId>
+<picture>https://asteril.com/images/laptop.jpg</picture>
+<name>Ігровий ноутбук TestBook 15</name>
+<description>Потужний ноутбук для роботи та навчання.</description>
+<vendorCode>TB-15-X</vendorCode>
+<vendor>TestBrand</vendor>
+<barcode>987654321</barcode>
+<purchasePrice>18000</purchasePrice>
+<param name="Колір">Сірий</param>
+</offer>
+<offer id="11" available="true">
+<url>https://asteril.com</url>
+<price>1200</price>
+<categoryId>2002</categoryId>
+<picture>https://asteril.com/images/mouse.jpg</picture>
+<name>Бездротова мишка TestMouse M1</name>
+<description>Зручна ергономічна мишка з підсвічуванням.</description>
+<vendorCode>TM-01</vendorCode>
+<vendor>TestBrand</vendor>
+<barcode>987654322</barcode>
+<purchasePrice>700</purchasePrice>
+<param name="Тип підключення">Bluetooth</param>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
